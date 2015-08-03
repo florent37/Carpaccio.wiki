@@ -1,5 +1,7 @@
 #RecyclerView Mapping
 
+**This method is available in CommonViewController**
+
 ##In your layout :
 
 R.layout.activity_main_recyclerview_mapping
